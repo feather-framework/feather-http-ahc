@@ -39,7 +39,7 @@ Use Swift Package Manager; add the dependency to your `Package.swift` file:
 Then add `FeatherHTTP` to your target dependencies:
 
 ```swift
-.product(name: "FeatherHTTP", package: "feather-http"),
+.product(name: "FeatherHTTPAsyncHTTPClient", package: "feather-http-ahc"),
 ```
 
 ## Usage

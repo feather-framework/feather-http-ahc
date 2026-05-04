@@ -34,9 +34,7 @@ let package = Package(
         .library(name: "FeatherHTTPAsyncHTTPClient", targets: ["FeatherHTTPAsyncHTTPClient"]),
     ],
     dependencies: [
-//        .package(url: "https://github.com/feather-framework/feather-http", from: "1.0.0"),
-        .package(url: "https://github.com/feather-framework/feather-http", branch: "main"),
-
+        .package(url: "https://github.com/feather-framework/feather-http", exact: "1.0.0-beta.1"),
         .package(url: "https://github.com/swift-server/async-http-client", from: "1.33.0"),
         // [docc-plugin-placeholder]
     ],
